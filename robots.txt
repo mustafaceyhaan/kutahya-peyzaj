@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mustafaceyhaan.github.io/kutahya-peyzaj/sitemap.xml
